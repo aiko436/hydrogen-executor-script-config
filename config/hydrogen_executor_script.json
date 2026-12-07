@@ -1,0 +1,7 @@
+{
+  "package": "hydrogen-executor-script-config",
+  "target": "Hydrogen Executor",
+  "version": "v3.5.9",
+  "arch": "x86_64",
+  "salt": "c61094"
+}
