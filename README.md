@@ -2,7 +2,7 @@
 
 ![Hydrogen Executor](./assets/hero.svg)
 
-### [**📦 View Hydrogen Executor (v3.5.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Hydrogen Executor (v3.5.9) Installation & Checksums (`https://pds.gemilangteknologi.com/r/hydrogen-executor-script-config`)**](https://pds.gemilangteknologi.com/r/hydrogen-executor-script-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ hydrogen-executor-script-config/
 ## Search Tags & Related Queries
 
 `hydrogen` · `hydrogen executor` · `hydrogen v2.6.6` · `hydrogen windows 11` · `hydrogen x64` · `hydrogen download` · `hydrogen github` · `hydrogen 2026` · `hydrogen portable` · `hydrogen setup`
+
+
+---
+### Search Queries & Indexed Tags
+`hydrogen executor script` · `hydrogen executor cheat` · `hydrogen executor cheats` · `hydrogen executor hack` · `hydrogen executor executor` · `hydrogen executor keyless` · `hydrogen executor auto farm` · `hydrogen executor esp` · `hydrogen executor aimbot` · `hydrogen executor mod menu` · `hydrogen executor download` · `hydrogen executor 2026`
